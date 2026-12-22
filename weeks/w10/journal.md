@@ -40,4 +40,5 @@ publish: true
 - **Everything is in English:** panel, status messages, mood names and code comments.
 - **Variable names fixed:** some were the same as p5 functions (`hue`, `filter`, `alpha`, `noise`), which caused the error you saw.
 
+
 ## Reflection
