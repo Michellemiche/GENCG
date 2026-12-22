@@ -4,20 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "b147d99d04e75cb2",
+        "id": "8dc71dc2cbfd8176",
         "type": "tabs",
         "children": [
           {
-            "id": "726b601b46577344",
+            "id": "40d7bfd075010b15",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "markdown",
               "state": {
-                "file": "Unbenannt 1.base",
-                "viewName": "Sicht"
+                "file": "weeks/w04/index.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-table",
-              "title": "Unbenannt 1"
+              "icon": "lucide-file",
+              "title": "index"
             }
           }
         ]
@@ -188,10 +189,24 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "e6438b3a5a7c6a4e",
+  "active": "40d7bfd075010b15",
   "lastOpenFiles": [
-    "2026-12-22.md",
+    "weeks/w05/index.md",
+    "weeks/w07/index.md",
+    "weeks/w08/index.md",
+    "weeks/index.md",
+    "weeks/w13/index.md",
+    "weeks/w12/index.md",
+    "weeks/w11/index.md",
+    "weeks/w10/index.md",
+    "weeks/w09/index.md",
+    "weeks/w07/journal.md",
+    "weeks/w04/index.md",
+    "weeks/w03/index.md",
+    "weeks/w03/journal.md",
+    "weeks/w02/journal.md",
     "Unbenannt 1.base",
+    "2026-12-22.md",
     "Unbenannt.base",
     "Unbenannt.canvas",
     "weeks/w13/Recording sounds.mp4",
@@ -203,7 +218,6 @@
     "weeks/w10/Recording sounds.mp4",
     "weeks/w10/inspo1.mp4",
     "weeks/w08/journal.md",
-    "weeks/w07/journal.md",
     "weeks/w05/journal.md",
     "weeks/w13/journal.md",
     "sound-grid/README.md",
@@ -212,20 +226,8 @@
     "weeks/w10/journal.md",
     "weeks/w09/journal.md",
     "weeks/w04/journal.md",
-    "weeks/w03/journal.md",
     "circle-plotter/README.md",
-    "weeks/w13/index.md",
     "weeks/w12 copy/journal.md",
-    "weeks/w12 copy/index.md",
-    "weeks/w12/index.md",
-    "weeks/w11 copy/journal.md",
-    "weeks/w11 copy/index.md",
-    "weeks/w11/index.md",
-    "weeks/w10 copy/w10/journal.md",
-    "weeks/w10 copy/w10/index.md",
-    "weeks/w10 copy/journal.md",
-    "weeks/w10 copy/index.md",
-    "weeks/w10/index.md",
     "Pasted image 20261117102256.png",
     "Pasted image 20261117102059.png",
     "Pasted image 20261112155554.png",
